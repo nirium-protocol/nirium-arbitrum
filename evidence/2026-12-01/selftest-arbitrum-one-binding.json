@@ -1,0 +1,38 @@
+{
+  "version": "nirium-payment-binding-v1",
+  "content_sha256": "459d6b98f7706515209274026bb41b0205df5863db95098921e1fc05130e2003",
+  "record": {
+    "labels": [
+      "selftest"
+    ],
+    "payment": {
+      "amount": "10000",
+      "asset": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+      "decimals": 6,
+      "from": "0xf7D002d6E6063203DBA2Db7e1AF4b95D5E502572",
+      "locator": {
+        "index": 1,
+        "kind": "evm-log"
+      },
+      "network": "eip155:42161",
+      "to": "0x1dfBCA8E9f8530e13299C03721808f62f5E4174f",
+      "tx": "0x47be2a4a11393614a83968360dc350a6ca158766c3122da40ae38bd057583509",
+      "x402": {
+        "nonce": "0x4b6e8be625eb5d679900f1907e7d928c233be98f1d384886fb3624d9d8face88",
+        "resource": "http://127.0.0.1:40919/data",
+        "scheme": "exact"
+      }
+    },
+    "purpose": {
+      "note": "Nirium SDK selftest: x402Serve + createX402Fetch with policy",
+      "ref": "selftest-2026-12-01-arbitrum-one-sdk-01"
+    }
+  },
+  "agent": {
+    "alg": "eip191-secp256k1",
+    "key": "0xf7D002d6E6063203DBA2Db7e1AF4b95D5E502572",
+    "signature": "0x514b2091999e6a679d336ea8c94a567580d2d6dbaea0fc2d9df13ea61a82a5643a5c51926eb6266794a0f6c76a0c7c62da52120820be0d00f77e2347320c66931c",
+    "statement": "nirium-audit-v1:459d6b98f7706515209274026bb41b0205df5863db95098921e1fc05130e2003"
+  },
+  "network": "eip155:42161"
+}
