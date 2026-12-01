@@ -1,0 +1,38 @@
+{
+  "version": "nirium-payment-binding-v1",
+  "content_sha256": "818e8b559a5963b2d39d8d14f9ff592e011cd4431cc53ea36e1a71cc9205b24d",
+  "record": {
+    "labels": [
+      "selftest"
+    ],
+    "payment": {
+      "amount": "10000",
+      "asset": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+      "decimals": 6,
+      "from": "0xf7D002d6E6063203DBA2Db7e1AF4b95D5E502572",
+      "locator": {
+        "index": 1,
+        "kind": "evm-log"
+      },
+      "network": "eip155:42161",
+      "to": "0x5A654cC1a3edDaa0C5cD10438EA5Eb5B0E4f37d8",
+      "tx": "0x2846e3245bc6262a400228108651cb65c696c6d9ea814010da562ab1b3944ded",
+      "x402": {
+        "nonce": "0xc55c004df9b2d6fc8c3593d5d01b75ee088ab630f8e64f56be446c8b889b6647",
+        "resource": "https://nirium-market-arbitrum.fly.dev/v1/market",
+        "scheme": "exact"
+      }
+    },
+    "purpose": {
+      "note": "Nirium x402 market query (Arbitrum network conditions)",
+      "ref": "selftest-2026-12-01-arbitrum-one-market-01"
+    }
+  },
+  "agent": {
+    "alg": "eip191-secp256k1",
+    "key": "0xf7D002d6E6063203DBA2Db7e1AF4b95D5E502572",
+    "signature": "0xfa11336f3762b2d26870a56b6062701fcd4838feb588d42ee3e4c4b7d74e9bb33f719dd69da0fc91127e0190fe485e121cb5c9326b7495977a18af116498c7bc1b",
+    "statement": "nirium-audit-v1:818e8b559a5963b2d39d8d14f9ff592e011cd4431cc53ea36e1a71cc9205b24d"
+  },
+  "network": "eip155:42161"
+}
