@@ -9,11 +9,12 @@ primary_region = "iad"
 
 [env]
   PORT = "8080"
-  # Arbitrum Sepolia first (test tokens, the team's test payTo). Mainnet is a separate change:
-  # NIRIUM_NETWORK = "eip155:42161", the market-only payTo, and NIRIUM_MARKET_ALLOW_MAINNET = "1"
-  # (each mainnet sale is income for Nirium).
-  NIRIUM_NETWORK = "eip155:421614"
-  NIRIUM_EVM_PAYTO = "0xb1988D8220eDfDf2f8519aAB223FA3882D057C6b"
+  # Arbitrum One mainnet since 1 Dec 2026. Each sale is income for Nirium and goes to the market-only
+  # payTo below (public address; the server holds no key). Tier A countries get 451 (geo.mjs).
+  # Back to Sepolia: NIRIUM_NETWORK = "eip155:421614", NIRIUM_EVM_PAYTO = "0xb1988D8220eDfDf2f8519aAB223FA3882D057C6b", drop ALLOW_MAINNET.
+  NIRIUM_NETWORK = "eip155:42161"
+  NIRIUM_EVM_PAYTO = "0x5A654cC1a3edDaa0C5cD10438EA5Eb5B0E4f37d8"
+  NIRIUM_MARKET_ALLOW_MAINNET = "1"
 
 [http_service]
   internal_port = 8080
