@@ -1,0 +1,32 @@
+{
+  "version": "nirium-payment-binding-v1",
+  "content_sha256": "a6dc8bc2c401c378e906e35d88ce14e521a6e6c7a5e2236406cd78df9efff405",
+  "record": {
+    "labels": [
+      "selftest"
+    ],
+    "payment": {
+      "amount": "10000",
+      "asset": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+      "decimals": 6,
+      "from": "0xf7D002d6E6063203DBA2Db7e1AF4b95D5E502572",
+      "locator": {
+        "index": 1,
+        "kind": "evm-log"
+      },
+      "network": "eip155:42161",
+      "to": "0x1dfBCA8E9f8530e13299C03721808f62f5E4174f",
+      "tx": "0x47be2a4a11393614a83968360dc350a6ca158766c3122da40ae38bd057583509",
+      "x402": {
+        "nonce": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "resource": "Nirium selftest resource (local server, test fixture)",
+        "scheme": "exact"
+      }
+    },
+    "purpose": {
+      "note": "verifier test against Nirium's own selftest settlement on Arbitrum One",
+      "ref": "fixture-arbitrum-2026-12-01"
+    }
+  },
+  "network": "eip155:42161"
+}
