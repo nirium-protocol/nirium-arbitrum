@@ -19,6 +19,22 @@ export const STORIES = [
     },
   },
   {
+    cid: "QmXpZYsubuVkYiyx6Ddr6UrP3q1DFNZ17KxYCJYtPU4LXj",
+    title: { en: "A post-quantum receipt on Arbitrum One", es: "Un recibo post-cuántico en Arbitrum One" },
+    text: {
+      en: "A $0.01 payment on Arbitrum One on 8 Dec 2026, paid by the team, whose receipt also carries an ML-DSA-65 (NIST FIPS 204) signature. The payer registered that key on chain before paying; your browser checks both.",
+      es: "Un pago de $0.01 en Arbitrum One el 8 dic 2026, pagado por el equipo, cuyo recibo también lleva una firma ML-DSA-65 (NIST FIPS 204). Quien paga registró esa llave en la cadena antes de pagar; tu navegador revisa las dos cosas.",
+    },
+  },
+  {
+    cid: "QmQC58GZprJgBnDEDM9NGH9ZVpQCQEmG1DUEDJYhMjDtCd",
+    title: { en: "A receipt with a post-quantum signature", es: "Un recibo con firma post-cuántica" },
+    text: {
+      en: "A $0.01 payment on Arbitrum Sepolia whose receipt also carries an ML-DSA-65 (NIST FIPS 204) signature. The payer registered that key on chain before paying; your browser checks both. Try to break it.",
+      es: "Un pago de $0.01 en Arbitrum Sepolia cuyo recibo también lleva una firma ML-DSA-65 (NIST FIPS 204). Quien paga registró esa llave en la cadena antes de pagar; tu navegador revisa las dos cosas. Intenta romperla.",
+    },
+  },
+  {
     cid: "QmcyUo6W7Bmrn4Vyb2kbTwLwJeHFdeG3Lpg5xPw5v1p3hq",
     edit: "amount",
     title: { en: "An edited receipt", es: "Un recibo editado" },
