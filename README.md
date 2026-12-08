@@ -24,7 +24,7 @@ Arbitrum's network table.
 | Receipt verifier (`arbitrum/verify-evm-receipt.mjs`) | yes, our selftest receipt | yes, our selftest receipt; fixtures from our own selftest |
 | Pre-sign policy (`arbitrum/policy/`) | offline tests | not yet |
 | Pay and charge library (`arbitrum/sdk/`) | yes (selftest, 1 Dec 2026) | yes (selftest, 1 Dec 2026) |
-| Post-quantum signature on receipts (ML-DSA-65, `arbitrum/pq-registry/`) | yes, registry + one team self-test receipt (8 Dec 2026) | not yet |
+| Post-quantum signature on receipts (ML-DSA-65, `arbitrum/pq-registry/`) | yes, registry + one team self-test receipt (8 Dec 2026) | yes, registry + one team self-test receipt (8 Dec 2026) |
 | x402 market (`arbitrum/market/`) | offline tests | yes, live at nirium-market-arbitrum.fly.dev (selftest sale, 1 Dec 2026) |
 
 A row says "yes" only once a settled payment's hash is in [`evidence/`](evidence/README.md).

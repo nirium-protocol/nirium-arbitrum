@@ -29,6 +29,8 @@ export const PQ_REGISTRY = Object.freeze({
   // Filled in when NiriumPqKeyRegistry is deployed on each network (pq-registry/deploy.mjs).
   // Arbitrum Sepolia, deployed 8-dic-2026: tx 0x64b30e4d454882ac849b753eb6fa9703662707d1e59dd59fb8013b350d652044, block 336119335
   "eip155:421614": "0xe0f1d7596D52A6D72b53dA4276485fADc3991587",
+  // Arbitrum One, deployed 8-dic-2026: tx 0xf0c8fc6258c4726ff2f2b78618957db706aa918946d6e15c832b66fc73488cc2, block 531530446
+  "eip155:42161": "0x0bB3cF655014425F612CaC0E8637082743878760",
 });
 
 export const PQ_REGISTRY_ABI = parseAbi([

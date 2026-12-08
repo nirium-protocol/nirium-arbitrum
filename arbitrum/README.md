@@ -51,7 +51,7 @@ Exit code 0 means valid, 1 means a check failed, 2 means bad input.
 
 A receipt can also carry an ML-DSA-65 (NIST FIPS 204) signature over the same statement the payer
 signs with EIP-191. The payer registers sha-256 of that key once, from its own address, in
-`NiriumPqKeyRegistry` (Arbitrum Sepolia `0xe0f1d7596D52A6D72b53dA4276485fADc3991587`; Arbitrum One: not deployed yet); the verifier
+`NiriumPqKeyRegistry` (Arbitrum Sepolia `0xe0f1d7596D52A6D72b53dA4276485fADc3991587`; Arbitrum One `0x0bB3cF655014425F612CaC0E8637082743878760`); the verifier
 accepts the key only if it was registered before the payment, by block timestamp: on Arbitrum `block.number` inside a contract is the Ethereum block, so the registry's block number cannot be compared with the payment's Arbitrum block.
 
 ```js
