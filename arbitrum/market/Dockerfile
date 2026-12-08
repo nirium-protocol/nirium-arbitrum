@@ -8,7 +8,7 @@ COPY arbitrum/package.json arbitrum/package-lock.json ./
 RUN npm ci --ignore-scripts --no-audit --no-fund
 COPY arbitrum/sdk ./sdk
 COPY arbitrum/policy ./policy
-COPY arbitrum/verify-evm-core.mjs arbitrum/verify-evm-receipt.mjs ./
+COPY arbitrum/verify-evm-core.mjs arbitrum/verify-evm-pq.mjs arbitrum/verify-evm-receipt.mjs ./
 COPY arbitrum/market/package.json arbitrum/market/package-lock.json ./market/
 WORKDIR /app/arbitrum/market
 RUN npm ci --ignore-scripts --no-audit --no-fund
