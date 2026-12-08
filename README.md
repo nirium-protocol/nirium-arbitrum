@@ -24,6 +24,7 @@ Arbitrum's network table.
 | Receipt verifier (`arbitrum/verify-evm-receipt.mjs`) | yes, our selftest receipt | yes, our selftest receipt; fixtures from our own selftest |
 | Pre-sign policy (`arbitrum/policy/`) | offline tests | not yet |
 | Pay and charge library (`arbitrum/sdk/`) | yes (selftest, 1 Dec 2026) | yes (selftest, 1 Dec 2026) |
+| Post-quantum signature on receipts (ML-DSA-65, `arbitrum/pq-registry/`) | yes, registry + one team self-test receipt (8 Dec 2026) | yes, registry + one team self-test receipt (8 Dec 2026) |
 | x402 market (`arbitrum/market/`) | offline tests | yes, live at nirium-market-arbitrum.fly.dev (selftest sale, 1 Dec 2026) |
 
 A row says "yes" only once a settled payment's hash is in [`evidence/`](evidence/README.md).
@@ -39,6 +40,8 @@ Nothing here has had an external audit.
 | [`arbitrum/verify-evm-core.mjs`](arbitrum/verify-evm-core.mjs) | Checks a receipt against a USDC `Transfer` log (tx hash + block logIndex), the EIP-3009 `AuthorizationUsed` nonce and the payer's signature. The CLI, `verifyReceipt` and a browser run this file |
 | [`arbitrum/verify-evm-receipt.mjs`](arbitrum/verify-evm-receipt.mjs) | The command line for it |
 | [`arbitrum/sdk/`](arbitrum/sdk/README.md) | The library: `x402Serve` to charge, `createX402Fetch` to pay (with an optional policy), `bindReceipt` and `verifyReceipt` |
+| [`arbitrum/pq-registry/`](arbitrum/pq-registry/README.md) | `NiriumPqKeyRegistry`: each payer registers, once, sha-256 of its ML-DSA-65 key, so a receipt's post-quantum signature can be tied to the payer |
+| [`arbitrum/verify-evm-pq.mjs`](arbitrum/verify-evm-pq.mjs) | The post-quantum check: the ML-DSA-65 signature and the payer's registration (timestamp before the payment) |
 | [`arbitrum/policy/`](arbitrum/policy/README.md) | Pre-sign policy: DENY, WAIT, a timeout and every malformed answer sign nothing |
 | [`arbitrum/market/`](arbitrum/market/README.md) | x402 market: Arbitrum network conditions (fees, block fill, block time) for $0.01 per query |
 | [`arbitrum/demo/`](arbitrum/demo/README.md) | Reference x402 `exact` payment with PayAI as facilitator, then the receipt |
