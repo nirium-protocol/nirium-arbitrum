@@ -41,6 +41,8 @@ Nothing here has had an external audit.
 | [`vectors/`](vectors/README.md) | Conformance vectors: RFC 8785 canonical form and receipts with the verdict each must get |
 | [`arbitrum/verify-evm-core.mjs`](arbitrum/verify-evm-core.mjs) | Checks a receipt against a USDC `Transfer` log (tx hash + block logIndex), the EIP-3009 `AuthorizationUsed` nonce and the payer's signature. The CLI, `verifyReceipt` and a browser run this file |
 | [`arbitrum/verify-evm-receipt.mjs`](arbitrum/verify-evm-receipt.mjs) | The command line for it |
+| [`arbitrum/verify-evm-seal.mjs`](arbitrum/verify-evm-seal.mjs) | A ledger date for a receipt: checks that a transaction carries its statement, so the record existed by that block. Useful for a refusal, which has no payment on chain |
+| [`arbitrum/sdk/compare.mjs`](arbitrum/sdk/compare.mjs) | Authorized against paid: puts a decision receipt, its payment receipt and the transfer on chain side by side and lists what differs |
 | [`arbitrum/sdk/`](arbitrum/sdk/README.md) | The library: `x402Serve` to charge, `createX402Fetch` to pay (with an optional policy), `bindReceipt` and `verifyReceipt` |
 | [`arbitrum/pq-registry/`](arbitrum/pq-registry/README.md) | `NiriumPqKeyRegistry`: each payer registers, once, sha-256 of its ML-DSA-65 key, so a receipt's post-quantum signature can be tied to the payer |
 | [`arbitrum/verify-evm-pq.mjs`](arbitrum/verify-evm-pq.mjs) | The post-quantum check: the ML-DSA-65 signature and the payer's registration (timestamp before the payment) |

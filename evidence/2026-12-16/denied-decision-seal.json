@@ -1,0 +1,9 @@
+{
+  "tx": "0xf9f68c60304e0dc0ff3634b5a7040aa04eea9e8f4e02fb2d613e258865634253",
+  "network": "eip155:421614",
+  "from": "0xa45a9fc0a429c6e7d7cffd193ba02e7a88257de1",
+  "byPayer": true,
+  "blockNumber": 338243384,
+  "timestamp": 1797450430,
+  "time": "2026-12-16T19:47:10.000Z"
+}
