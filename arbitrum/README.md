@@ -32,7 +32,8 @@ Arbitrum One (`eip155:42161`, needs `allowMainnet: true`). `x402Serve` needs `ex
 |---|---|
 | `nirium-arbitrum` | `x402Serve`, `createX402Fetch`, `settlementOf`, `bindReceipt`, `verifyReceipt`, `createRulesPolicy` |
 | `nirium-arbitrum/policy` | The pre-sign policy gate (decodes what is about to be signed, asks your policy, signs only on a bound ALLOW) |
-| `nirium-arbitrum/policy/rules` | A small reference policy engine: max amount, approval line, allowlists |
+| `nirium-arbitrum/policy/rules` | A small reference policy engine: max amount, approval line, allowlists, a refusal code on every DENY/WAIT, and an optional payout-proof check (`payToProof`) |
+| `nirium-arbitrum/policy/payto-proof` | `checkPayToProof`: is this payTo one the seller publishes (draft x402 Payout Proofs, DNS and well-known file)? |
 | `nirium-arbitrum/receipt` | `bindReceipt` and `verifyReceipt` on their own, without the Express middleware |
 | `nirium-arbitrum/decision` | Decision receipts: `bindDecision`, `verifyDecision`, `collectDecisions` (also exported from `nirium-arbitrum`) |
 | `nirium-arbitrum/verify` | The receipt verifier as a library. No Node-only code, so it runs in Node and in the browser |
@@ -43,6 +44,8 @@ Check a receipt from the command line:
 
 ```bash
 npx -p nirium-arbitrum nirium-verify-evm receipt.json
+# with what you received: the seller's receipt and the response body
+npx -p nirium-arbitrum nirium-verify-evm receipt.json --seller-receipt seller.json --response-body body.bin
 ```
 
 Exit code 0 means valid, 1 means a check failed, 2 means bad input.
