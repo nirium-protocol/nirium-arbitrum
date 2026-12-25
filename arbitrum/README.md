@@ -46,6 +46,9 @@ Check a receipt from the command line:
 
 ```bash
 npx -p nirium-arbitrum nirium-verify-evm receipt.json
+# a real one to try: our own test payment on Arbitrum One
+curl -sO https://raw.githubusercontent.com/nirium-protocol/nirium-arbitrum/main/evidence/2026-12-01/selftest-arbitrum-one-binding.json
+npx -p nirium-arbitrum nirium-verify-evm selftest-arbitrum-one-binding.json
 # with what you received: the seller's receipt and the response body
 npx -p nirium-arbitrum nirium-verify-evm receipt.json --seller-receipt seller.json --response-body body.bin
 # the seller's EIP-712 receipt must be signed by the address that was paid
