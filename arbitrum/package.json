@@ -9,7 +9,7 @@
     "url": "git+https://github.com/nirium-protocol/nirium-arbitrum.git",
     "directory": "arbitrum"
   },
-  "homepage": "https://github.com/nirium-protocol/nirium-arbitrum#readme",
+  "homepage": "https://nirium.xyz/arbitrum",
   "bugs": {
     "url": "https://github.com/nirium-protocol/nirium-arbitrum/issues"
   },
